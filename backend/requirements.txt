@@ -1,0 +1,2 @@
+# Superseded by pyproject.toml — use uv instead:
+#   uv sync --group dev
